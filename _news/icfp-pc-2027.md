@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I will be on the Program Committee of ICFP'27!
+I will be on the Program Committee of ICFP'27.
